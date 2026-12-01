@@ -14,6 +14,7 @@ public final class ServiceValidationConstants {
     public static final int USERNAME_MIN_LENGTH = 6;
     public static final int USERNAME_MAX_LENGTH = 30;
     public static final String INVALID_EMAIL = "{greenCity.validation.invalid.email}";
+    public static final String EMAIL_REGEXP = "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$";
     public static final String INVALID_USERNAME = "{greenCity.validation.invalid.username}";
     public static final String INVALID_PASSWORD = "{greenCity.validation.invalid.password}";
     public static final String MIN_AMOUNT_OF_TAGS = "{greenCity.validation.empty.tags}";
