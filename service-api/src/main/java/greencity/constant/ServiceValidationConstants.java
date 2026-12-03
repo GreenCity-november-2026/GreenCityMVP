@@ -9,6 +9,12 @@ public final class ServiceValidationConstants {
     public static final int CATEGORY_NAME_MIN_LENGTH = 3;
     public static final int CATEGORY_NAME_MAX_LENGTH = 30;
     public static final int MAX_AMOUNT_OF_TAGS = 3;
+    public static final int EVENT_TITLE_MAX_LENGTH = 70;
+    public static final int EVENT_DESCRIPTION_MIN_LENGTH = 20;
+    public static final int EVENT_DESCRIPTION_MAX_LENGTH = 63206;
+    public static final int EVENT_MAX_DAYS = 7;
+    public static final int EVENT_MAX_IMAGES = 5;
+    public static final String URL_REGEXP = "^https?://\\S+$";
     public static final int HABIT_FACT_MIN_LENGTH = 3;
     public static final int HABIT_FACT_MAX_LENGTH = 300;
     public static final int USERNAME_MIN_LENGTH = 6;
