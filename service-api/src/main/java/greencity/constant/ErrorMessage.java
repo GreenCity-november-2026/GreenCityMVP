@@ -134,6 +134,22 @@ public final class ErrorMessage {
     public static final String USER_HAS_NO_FRIEND_WITH_ID = "User has no friend with this id: ";
     public static final String INVALID_DURATION = "The duration for such habit is lower than previously set";
 
+    public static final String EVENT_TITLE_REQUIRED = "Enter a title";
+    public static final String EVENT_TITLE_TOO_LONG = "Title must not exceed 70 characters";
+    public static final String EVENT_DESCRIPTION_LENGTH = "Description must be from 20 to 63206 characters";
+    public static final String EVENT_DAYS_COUNT = "Event must have from 1 to 7 dates";
+    public static final String EVENT_TAGS_REQUIRED = "Select at least one initiative type";
+    public static final String EVENT_INVALID_TAGS = "Initiative type must be one of the event tags";
+    public static final String EVENT_DATE_REQUIRED = "Start and finish date-time are required";
+    public static final String EVENT_START_IN_PAST = "Past dates and times are not allowed";
+    public static final String EVENT_FINISH_BEFORE_START = "Finish time must be after start time";
+    public static final String EVENT_PLACE_OR_LINK_REQUIRED = "Specify a place and/or an online link for each date";
+    public static final String EVENT_INVALID_LINK = "Online link must be a valid http(s) URL";
+    public static final String EVENT_TOO_MANY_IMAGES = "You can upload up to 5 images";
+    public static final String EVENT_IMAGE_WRONG_TYPE =
+        "Download PNG or JPG only. File size should be less than 10MB";
+    public static final String EVENT_INVALID_MAIN_IMAGE = "Main image index is out of range";
+
     private ErrorMessage() {
     }
 }
